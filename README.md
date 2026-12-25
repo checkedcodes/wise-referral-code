@@ -1,6 +1,6 @@
 # Wise Referral Code (December 2026)
 
-**Updated 19 December 2026: the current Wise referral code is logank43, and it only works as an invite link: https://wise.com/invite/dic/logank43**
+**Updated 23 December 2026: the current Wise referral code is logank43, and it only works as an invite link: https://wise.com/invite/dic/logank43**
 
 Wise has no box for a promo code, so typing `logank43` anywhere does nothing. Open the link, then create a personal or a business account.
 
@@ -12,7 +12,7 @@ Wise has no box for a promo code, so typing `logank43` anywhere does nothing. Op
 | How many times | Once |
 | Wise Business set-up fee | Not covered (US$31, £50, C$55, A$65) |
 | Exchange rate | The same mid-market rate with or without the invite |
-| Last checked | 19 December 2026 |
+| Last checked | 23 December 2026 |
 
 ## How much is it worth?
 
